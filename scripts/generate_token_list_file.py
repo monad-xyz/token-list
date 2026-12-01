@@ -20,7 +20,7 @@ DATA_DIR = "mainnet"
 OUTPUT_FILE = "tokenlist-mainnet.json"
 TOKEN_LIST_NAME = "Monad Mainnet"
 LOGO_URI = (
-    "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/assets/monad.svg"
+    "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/assets/monad.svg"
 )
 KEYWORDS = ["monad mainnet"]
 DEFAULT_VERSION_MAJOR = 1
@@ -87,7 +87,7 @@ def load_token_data(dir_path: Path) -> dict[str, Any]:
             if logo_uri:
                 root_dir = Path(__file__).resolve().parent.parent
                 token_data["logoURI"] = (
-                    f"https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/{logo_uri.relative_to(root_dir)}"
+                    f"https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/{logo_uri.relative_to(root_dir)}"
                 )
 
             return token_data
