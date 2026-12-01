@@ -5,12 +5,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/monad-crypto/token-list.git",
+    "url": "git+https://github.com/monad-xyz/token-list.git",
     "directory": "npm"
   },
-  "homepage": "https://github.com/monad-crypto/token-list/tree/main/npm#readme",
+  "homepage": "https://github.com/monad-xyz/token-list/tree/main/npm#readme",
   "bugs": {
-    "url": "https://github.com/monad-crypto/token-list/issues"
+    "url": "https://github.com/monad-xyz/token-list/issues"
   },
   "keywords": [
     "monad",

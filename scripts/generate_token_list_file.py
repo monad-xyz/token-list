@@ -19,9 +19,7 @@ import json5
 DATA_DIR = "mainnet"
 OUTPUT_FILE = "tokenlist-mainnet.json"
 TOKEN_LIST_NAME = "Monad Mainnet"
-LOGO_URI = (
-    "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/assets/monad.svg"
-)
+LOGO_URI = "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/assets/monad.svg"
 KEYWORDS = ["monad mainnet"]
 DEFAULT_VERSION_MAJOR = 1
 DEFAULT_VERSION_MINOR = 0
@@ -87,7 +85,7 @@ def load_token_data(dir_path: Path) -> dict[str, Any]:
             if logo_uri:
                 root_dir = Path(__file__).resolve().parent.parent
                 token_data["logoURI"] = (
-                    f"https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/{logo_uri.relative_to(root_dir)}"
+                    f"https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/{logo_uri.relative_to(root_dir)}"
                 )
 
             return token_data
