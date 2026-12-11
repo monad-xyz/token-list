@@ -1,6 +1,6 @@
 {
   "name": "Monad Testnet",
-  "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/assets/monad.svg",
+  "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/assets/monad.svg",
   "keywords": [
     "monad testnet"
   ],
@@ -12,7 +12,7 @@
       "name": "Monad",
       "symbol": "MON",
       "decimals": 18,
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/MON/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/MON/logo.svg"
     },
     {
       "chainId": 10143,
@@ -20,7 +20,7 @@
       "name": "USDC",
       "symbol": "USDC",
       "decimals": 6,
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/USDC/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/USDC/logo.svg"
     },
     {
       "chainId": 10143,
@@ -28,7 +28,7 @@
       "name": "Wrapped Ether",
       "symbol": "WETH",
       "decimals": 18,
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/WETH/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/WETH/logo.svg"
     },
     {
       "chainId": 10143,
@@ -36,7 +36,7 @@
       "name": "Wrapped MON",
       "symbol": "WMON",
       "decimals": 18,
-      "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/mainnet/WMON/logo.svg"
+      "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/mainnet/WMON/logo.svg"
     }
   ],
   "version": {
