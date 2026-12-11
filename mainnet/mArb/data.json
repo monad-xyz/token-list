@@ -1,0 +1,19 @@
+{
+  "chainId": 143,
+  "address": "0x19d1B398C195C429DB145B7aD75bE29F9913B5c9",
+  "name": "Midas Hyperithm Arbitrage",
+  "symbol": "mArb",
+  "decimals": 18,
+  "extensions": {
+    "coinGeckoId": "marb",
+    "bridgeInfo": {
+      "protocol": "LayerZero OFT",
+      "bridgeAddress": "0xf73c5Eb142F3005356BA324934c5B825Eb19E056"
+    },
+    "crossChainAddresses": {
+      "1": {
+        "address": "0xee53eE4c6532cF81B63EA49bE4bbDB0c2aB398be"
+      }
+    }
+  }
+}

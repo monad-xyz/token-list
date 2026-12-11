@@ -1,0 +1,19 @@
+{
+  "chainId": 143,
+  "address": "0xc88F78aDc8020d162A6f79dA268fFbb75e2d95F4",
+  "name": "Midas Hyperithm Arbitrage ETH",
+  "symbol": "mArbETH",
+  "decimals": 18,
+  "extensions": {
+    "coinGeckoId": "midas-hyperithm-arbitrage-eth",
+    "bridgeInfo": {
+      "protocol": "LayerZero OFT",
+      "bridgeAddress": "0x1ACB4d3220490174FC76f8cc974cC55faA457561"
+    },
+    "crossChainAddresses": {
+      "1": {
+        "address": "0x6D8a6E97446D858a1D1564BBDB4638429015DBe8"
+      }
+    }
+  }
+}
