@@ -1,0 +1,19 @@
+{
+  "chainId": 143,
+  "address": "0xF0303A66b7E6BdACAa973887f32e34EF8683a6FD",
+  "name": "Midas Hyperithm Arbitrage BTC",
+  "symbol": "mArbBTC",
+  "decimals": 18,
+  "extensions": {
+    "coinGeckoId": "midas-hyperithm-arbitrage-btc",
+    "bridgeInfo": {
+      "protocol": "LayerZero OFT",
+      "bridgeAddress": "0xfCCCef307748A008df421E3670355873ec7D6dA3"
+    },
+    "crossChainAddresses": {
+      "1": {
+        "address": "0xF44bCadd42f1Dace4e2E52Fe3bdA082148bcBFD3"
+      }
+    }
+  }
+}
