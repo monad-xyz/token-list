@@ -15,7 +15,9 @@ jobs:
     uses: ./.github/workflows/ci.yml
     permissions:
       contents: read
-    secrets: inherit
+    secrets:
+      COINGECKO_API_KEY: ${{ secrets.COINGECKO_API_KEY }}
+      COINGECKO_DEMO_API_KEY: ${{ secrets.COINGECKO_DEMO_API_KEY }}
 
   # Stages every package version not yet on the registry. Runs on every push to
   # main and does nothing when there is nothing new.
