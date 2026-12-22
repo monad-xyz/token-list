@@ -5,6 +5,11 @@ on:
     branches:
       - main
   workflow_call:
+    secrets:
+      COINGECKO_API_KEY:
+        required: false
+      COINGECKO_DEMO_API_KEY:
+        required: false
 
 permissions:
   contents: read
