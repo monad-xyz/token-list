@@ -85,7 +85,9 @@ runs:
             }
           }' | gh api graphql --input -
 
-        EXISTING_PR=$(gh pr list --base main --head "${BRANCH}" --state open --json number --jq '.[0].number // empty')
+        # --head matches the branch name in forks too, so skip PRs opened from a fork.
+        EXISTING_PR=$(gh pr list --base main --head "${BRANCH}" --state open \
+          --json number,isCrossRepository --jq 'map(select(.isCrossRepository | not))[0].number // empty')
         if [ -z "$EXISTING_PR" ]; then
           gh pr create \
             --title "$TITLE" \

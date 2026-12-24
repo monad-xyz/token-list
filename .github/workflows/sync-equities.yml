@@ -27,7 +27,6 @@ jobs:
       contents: read
     outputs:
       changed: ${{ steps.changes.outputs.changed }}
-      version: ${{ steps.version.outputs.value }}
       sync: ${{ steps.sync.outcome }}
     steps:
       - name: Checkout code
@@ -73,31 +72,11 @@ jobs:
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Sync npm/equities/package.json version
-        if: steps.changes.outputs.changed == 'true'
-        id: version
-        run: |
-          node npm/equities/scripts/codegen.mjs
-          echo "value=$(node -p "require('./npm/equities/package.json').version")" >> "$GITHUB_OUTPUT"
-
       # Run the structural check before opening the PR, so a list that fails it never
       # reaches one.
       - name: Validate equities token list
         if: steps.changes.outputs.changed == 'true'
         run: uv run python scripts/validate_equities.py --skip-onchain
-
-      - name: Write PR body
-        if: steps.changes.outputs.changed == 'true'
-        env:
-          VERSION: ${{ steps.version.outputs.value }}
-        run: |
-          {
-            echo "Automated sync from tokenized equity issuers: updates \`tokenlist-equities.json\` to v${VERSION} and bumps \`npm/equities/package.json\`. Merging stages \`@monad-crypto/equities-token-list\` on npm for approval."
-            echo
-            echo '```'
-            tr -d '`' < sync-output.txt # issuer data must not close the code block
-            echo '```'
-          } > pr-body.md
 
       - name: Upload generated files
         if: steps.changes.outputs.changed == 'true'
@@ -106,8 +85,7 @@ jobs:
           name: generated
           path: |
             tokenlist-equities.json
-            npm/equities/package.json
-            pr-body.md
+            sync-output.txt
           if-no-files-found: error
           overwrite: true
           retention-days: 1
@@ -132,18 +110,33 @@ jobs:
           name: generated
           path: ${{ runner.temp }}/generated
 
-      # The artifact comes from the less trusted build job. Copy only the expected
-      # files out of it, so it cannot replace the action or anything else run here.
+      # The artifact comes from the less trusted build job, so take only data from it.
+      # package.json and the PR body are written here instead.
       - name: Copy generated files into the checkout
-        env:
-          VERSION: ${{ needs.build.outputs.version }}
+        id: version
         run: |
-          [[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "::error::invalid version"; exit 1; }
-          for f in tokenlist-equities.json npm/equities/package.json pr-body.md; do
+          for f in tokenlist-equities.json sync-output.txt; do
             src="$RUNNER_TEMP/generated/$f"
             if [ -L "$src" ] || [ ! -f "$src" ]; then echo "::error::missing or invalid $f"; exit 1; fi
             cp "$src" "$f"
           done
+          version=$(jq -r '.version | "\(.major).\(.minor).\(.patch)"' tokenlist-equities.json)
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "::error::invalid version"; exit 1; }
+          jq --arg v "$version" '.version = $v' npm/equities/package.json > "$RUNNER_TEMP/package.json"
+          cp "$RUNNER_TEMP/package.json" npm/equities/package.json
+          echo "value=$version" >> "$GITHUB_OUTPUT"
+
+      - name: Write PR body
+        env:
+          VERSION: ${{ steps.version.outputs.value }}
+        run: |
+          {
+            echo "Automated sync from tokenized equity issuers: updates \`tokenlist-equities.json\` to v${VERSION} and bumps \`npm/equities/package.json\`. Merging stages \`@monad-crypto/equities-token-list\` on npm for approval."
+            echo
+            echo '```'
+            tr -d '`' < sync-output.txt # issuer data must not close the code block
+            echo '```'
+          } > pr-body.md
 
       # The org does not let GITHUB_TOKEN open PRs. This short-lived App token does,
       # and PRs opened with it trigger CI. Authenticates through OIDC: no stored key.
@@ -162,8 +155,8 @@ jobs:
         with:
           token: ${{ steps.app-token.outputs.token }}
           branch: sync/equities
-          commit-message: Sync equities token list to v${{ needs.build.outputs.version }}
-          title: Sync equities token list to v${{ needs.build.outputs.version }}
+          commit-message: Sync equities token list to v${{ steps.version.outputs.value }}
+          title: Sync equities token list to v${{ steps.version.outputs.value }}
           body-file: pr-body.md
           files: |
             tokenlist-equities.json
@@ -179,5 +172,5 @@ jobs:
     steps:
       - name: Fail if any issuer failed to sync
         run: |
-          echo "::error::Equities sync failed for at least one issuer; see the sync script output."
+          echo "::error::Equities sync failed for at least one issuer; see the sync script output. Use 'Re-run all jobs' to retry."
           exit 1
