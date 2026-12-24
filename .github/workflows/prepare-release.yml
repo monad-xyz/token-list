@@ -10,8 +10,8 @@ on:
 concurrency: ${{ github.workflow }}-${{ github.ref }}
 
 permissions:
-  contents: write
-  pull-requests: write
+  contents: read
+  id-token: write # exchanged for the PR bot App token
 
 jobs:
   open-pr:
@@ -60,10 +60,22 @@ jobs:
         run: |
           echo "Automated publishing PR: updates \`tokenlist-mainnet.json\` to v${VERSION} and bumps \`npm/token-list/package.json\`." > pr-body.md
 
+      # The org does not let GITHUB_TOKEN open PRs. This short-lived App token does,
+      # and PRs opened with it trigger CI. Authenticates through OIDC: no stored key.
+      - name: Create PR bot token
+        if: steps.changes.outputs.changed == 'true'
+        id: app-token
+        uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.5.0
+        with:
+          client-id: ${{ vars.PR_BOT_CLIENT_ID }}
+          permission-contents: write
+          permission-pull-requests: write
+
       - name: Create signed commit and open publishing PR
         if: steps.changes.outputs.changed == 'true'
         uses: ./.github/actions/open-signed-pr
         with:
+          token: ${{ steps.app-token.outputs.token }}
           branch: publish/v${{ steps.version.outputs.value }}
           commit-message: Update token list to v${{ steps.version.outputs.value }}
           title: Publish token list v${{ steps.version.outputs.value }}

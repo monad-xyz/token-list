@@ -4,6 +4,9 @@ description: >-
   for it or update the PR already open from that branch.
 
 inputs:
+  token:
+    description: GitHub App token with contents and pull-requests write access
+    required: true
   branch:
     description: Branch to (re)create from the current tip of main
     required: true
@@ -26,7 +29,7 @@ runs:
     - name: Create signed commit and open PR
       shell: bash
       env:
-        GH_TOKEN: ${{ github.token }}
+        GH_TOKEN: ${{ inputs.token }}
         REPO: ${{ github.repository }}
         BRANCH: ${{ inputs.branch }}
         COMMIT_MESSAGE: ${{ inputs.commit-message }}
