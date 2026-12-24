@@ -4,6 +4,9 @@ description: >-
   for it or update the PR already open from that branch.
 
 inputs:
+  token:
+    description: GitHub App token with contents and pull-requests write access
+    required: true
   branch:
     description: Branch to (re)create from the current tip of main
     required: true
@@ -26,7 +29,7 @@ runs:
     - name: Create signed commit and open PR
       shell: bash
       env:
-        GH_TOKEN: ${{ github.token }}
+        GH_TOKEN: ${{ inputs.token }}
         REPO: ${{ github.repository }}
         BRANCH: ${{ inputs.branch }}
         COMMIT_MESSAGE: ${{ inputs.commit-message }}
@@ -82,7 +85,9 @@ runs:
             }
           }' | gh api graphql --input -
 
-        EXISTING_PR=$(gh pr list --base main --head "${BRANCH}" --state open --json number --jq '.[0].number // empty')
+        # --head matches the branch name in forks too, so skip PRs opened from a fork.
+        EXISTING_PR=$(gh pr list --base main --head "${BRANCH}" --state open \
+          --json number,isCrossRepository --jq 'map(select(.isCrossRepository | not))[0].number // empty')
         if [ -z "$EXISTING_PR" ]; then
           gh pr create \
             --title "$TITLE" \
