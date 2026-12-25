@@ -1,6 +1,6 @@
 {
   "name": "Tokenized Equities on Monad",
-  "logoURI": "https://raw.githubusercontent.com/monad-crypto/token-list/refs/heads/main/assets/monad.svg",
+  "logoURI": "https://raw.githubusercontent.com/monad-xyz/token-list/refs/heads/main/assets/monad.svg",
   "keywords": [
     "monad mainnet",
     "tokenized equities",
@@ -17,7 +17,7 @@
       "description": "Tokenized stocks and ETFs issued by Anchored"
     }
   },
-  "timestamp": "2026-11-26T11:39:04.926685+00:00",
+  "timestamp": "2026-12-24T17:48:41.309544+00:00",
   "tokens": [
     {
       "chainId": 143,
@@ -5131,6 +5131,36 @@
     },
     {
       "chainId": 143,
+      "address": "0x8D3f85762391417703E700e7D6898b53f49F6926",
+      "name": "BeOne Medicines xStock",
+      "symbol": "BEONEx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x8D3f85762391417703E700e7D6898b53f49F6926"
+          },
+          "10": {
+            "address": "0x8D3f85762391417703E700e7D6898b53f49F6926"
+          },
+          "56": {
+            "address": "0x8D3f85762391417703E700e7D6898b53f49F6926"
+          },
+          "999": {
+            "address": "0x8D3f85762391417703E700e7D6898b53f49F6926"
+          },
+          "42161": {
+            "address": "0x8D3f85762391417703E700e7D6898b53f49F6926"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/BEONEx.png"
+    },
+    {
+      "chainId": 143,
       "address": "0xac83068382986De6BB4e77eD0a5A4e49D8a4fa23",
       "name": "Brookfield Renewable xStock",
       "symbol": "BEPCx",
@@ -5827,6 +5857,36 @@
         }
       },
       "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/BLSHx.png"
+    },
+    {
+      "chainId": 143,
+      "address": "0xDF14270A11491a3e15d3ABca6559f16ee3C26FA5",
+      "name": "BitMine Immersion Technologies Series A Perpetual Preferred xStock",
+      "symbol": "BMNPx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0xDF14270A11491a3e15d3ABca6559f16ee3C26FA5"
+          },
+          "10": {
+            "address": "0xDF14270A11491a3e15d3ABca6559f16ee3C26FA5"
+          },
+          "56": {
+            "address": "0xDF14270A11491a3e15d3ABca6559f16ee3C26FA5"
+          },
+          "999": {
+            "address": "0xDF14270A11491a3e15d3ABca6559f16ee3C26FA5"
+          },
+          "42161": {
+            "address": "0xDF14270A11491a3e15d3ABca6559f16ee3C26FA5"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/BMNPx.png"
     },
     {
       "chainId": 143,
@@ -7506,6 +7566,37 @@
     },
     {
       "chainId": 143,
+      "address": "0x7C6D7Eb45ac0B82f8d3b258be8EaFA1e1EB11dfF",
+      "name": "Cboe Global Markets xStock",
+      "symbol": "CBOEx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "coinGeckoId": "cboe-global-markets-xstock",
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x7C6D7Eb45ac0B82f8d3b258be8EaFA1e1EB11dfF"
+          },
+          "10": {
+            "address": "0x7C6D7Eb45ac0B82f8d3b258be8EaFA1e1EB11dfF"
+          },
+          "56": {
+            "address": "0x7C6D7Eb45ac0B82f8d3b258be8EaFA1e1EB11dfF"
+          },
+          "999": {
+            "address": "0x7C6D7Eb45ac0B82f8d3b258be8EaFA1e1EB11dfF"
+          },
+          "42161": {
+            "address": "0x7C6D7Eb45ac0B82f8d3b258be8EaFA1e1EB11dfF"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/CBOEx.png"
+    },
+    {
+      "chainId": 143,
       "address": "0xc7acC638da6A8F61559342A36Bfb3ce8D5032Cb4",
       "name": "CBRE xStock",
       "symbol": "CBREx",
@@ -8855,7 +8946,6 @@
         "xstocks"
       ],
       "extensions": {
-        "coinGeckoId": "cleanspark-xstock",
         "crossChainAddresses": {
           "1": {
             "address": "0xD0194F0f077968DA8ca59811e9407f54AE6c9432"
@@ -9126,6 +9216,36 @@
     },
     {
       "chainId": 143,
+      "address": "0x6eEfeaDFb05dc0Bb47827c191B4cE50B62Be0521",
+      "name": "China Mobile xStock",
+      "symbol": "CMOBIx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x6eEfeaDFb05dc0Bb47827c191B4cE50B62Be0521"
+          },
+          "10": {
+            "address": "0x6eEfeaDFb05dc0Bb47827c191B4cE50B62Be0521"
+          },
+          "56": {
+            "address": "0x6eEfeaDFb05dc0Bb47827c191B4cE50B62Be0521"
+          },
+          "999": {
+            "address": "0x6eEfeaDFb05dc0Bb47827c191B4cE50B62Be0521"
+          },
+          "42161": {
+            "address": "0x6eEfeaDFb05dc0Bb47827c191B4cE50B62Be0521"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/CMOBIx.png"
+    },
+    {
+      "chainId": 143,
       "address": "0xd7C595a1C093BD21284E1acC036f37CDD429E536",
       "name": "CMS Energy xStock",
       "symbol": "CMSx",
@@ -9306,6 +9426,36 @@
         }
       },
       "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/CNMx.png"
+    },
+    {
+      "chainId": 143,
+      "address": "0xfF7B7c9d672Fd1CA5CE85b3977ac9CCB01E2d986",
+      "name": "CNOOC xStock",
+      "symbol": "CNOOCx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0xfF7B7c9d672Fd1CA5CE85b3977ac9CCB01E2d986"
+          },
+          "10": {
+            "address": "0xfF7B7c9d672Fd1CA5CE85b3977ac9CCB01E2d986"
+          },
+          "56": {
+            "address": "0xfF7B7c9d672Fd1CA5CE85b3977ac9CCB01E2d986"
+          },
+          "999": {
+            "address": "0xfF7B7c9d672Fd1CA5CE85b3977ac9CCB01E2d986"
+          },
+          "42161": {
+            "address": "0xfF7B7c9d672Fd1CA5CE85b3977ac9CCB01E2d986"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/CNOOCx.png"
     },
     {
       "chainId": 143,
@@ -14698,7 +14848,6 @@
         "xstocks"
       ],
       "extensions": {
-        "coinGeckoId": "eaton-corporation-plc-xstock",
         "crossChainAddresses": {
           "1": {
             "address": "0xBca703C64f616A17b4f2763F34f93400Dbe20F17"
@@ -17101,6 +17250,36 @@
     },
     {
       "chainId": 143,
+      "address": "0xD1Ace1828c03Da0426b004FAf6EEf3B9dB232A3c",
+      "name": "Furukawa Electric xStock",
+      "symbol": "FURKWx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0xD1Ace1828c03Da0426b004FAf6EEf3B9dB232A3c"
+          },
+          "10": {
+            "address": "0xD1Ace1828c03Da0426b004FAf6EEf3B9dB232A3c"
+          },
+          "56": {
+            "address": "0xD1Ace1828c03Da0426b004FAf6EEf3B9dB232A3c"
+          },
+          "999": {
+            "address": "0xD1Ace1828c03Da0426b004FAf6EEf3B9dB232A3c"
+          },
+          "42161": {
+            "address": "0xD1Ace1828c03Da0426b004FAf6EEf3B9dB232A3c"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/FURKWx.png"
+    },
+    {
+      "chainId": 143,
       "address": "0x8E6F462Beb0f109A9FcBCed65Ca96E0b3e1fAfcd",
       "name": "Forward Industries xStock",
       "symbol": "FWDIx",
@@ -18931,6 +19110,66 @@
     },
     {
       "chainId": 143,
+      "address": "0x08f826EB6896f910C0b860e33cD5839Cc7a76739",
+      "name": "HANMI Semiconductor xStock",
+      "symbol": "HANMSx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x08f826EB6896f910C0b860e33cD5839Cc7a76739"
+          },
+          "10": {
+            "address": "0x08f826EB6896f910C0b860e33cD5839Cc7a76739"
+          },
+          "56": {
+            "address": "0x08f826EB6896f910C0b860e33cD5839Cc7a76739"
+          },
+          "999": {
+            "address": "0x08f826EB6896f910C0b860e33cD5839Cc7a76739"
+          },
+          "42161": {
+            "address": "0x08f826EB6896f910C0b860e33cD5839Cc7a76739"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/HANMSx.png"
+    },
+    {
+      "chainId": 143,
+      "address": "0xFc5c32b62688926FaD1A45B5cc2348cDAb386e35",
+      "name": "Hanwha Systems xStock",
+      "symbol": "HANWHAx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0xFc5c32b62688926FaD1A45B5cc2348cDAb386e35"
+          },
+          "10": {
+            "address": "0xFc5c32b62688926FaD1A45B5cc2348cDAb386e35"
+          },
+          "56": {
+            "address": "0xFc5c32b62688926FaD1A45B5cc2348cDAb386e35"
+          },
+          "999": {
+            "address": "0xFc5c32b62688926FaD1A45B5cc2348cDAb386e35"
+          },
+          "42161": {
+            "address": "0xFc5c32b62688926FaD1A45B5cc2348cDAb386e35"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/HANWHAx.png"
+    },
+    {
+      "chainId": 143,
       "address": "0x63fa75424A1Cc95bdfAF5AA652B70aB867c385D5",
       "name": "Hasbro xStock",
       "symbol": "HASx",
@@ -19081,6 +19320,36 @@
         }
       },
       "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/HCAx.png"
+    },
+    {
+      "chainId": 143,
+      "address": "0x4a86516426a556E6B603EBab44d8eD60E356bc80",
+      "name": "HD Korea Shipbuilding & Offshore Engineering xStock",
+      "symbol": "HDKSOx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x4a86516426a556E6B603EBab44d8eD60E356bc80"
+          },
+          "10": {
+            "address": "0x4a86516426a556E6B603EBab44d8eD60E356bc80"
+          },
+          "56": {
+            "address": "0x4a86516426a556E6B603EBab44d8eD60E356bc80"
+          },
+          "999": {
+            "address": "0x4a86516426a556E6B603EBab44d8eD60E356bc80"
+          },
+          "42161": {
+            "address": "0x4a86516426a556E6B603EBab44d8eD60E356bc80"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/HDKSOx.png"
     },
     {
       "chainId": 143,
@@ -19416,6 +19685,36 @@
         }
       },
       "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/HIMSx.png"
+    },
+    {
+      "chainId": 143,
+      "address": "0xc8caf3D69b2b802dF5Aee05c41a1b50f7408C56C",
+      "name": "Hitachi xStock",
+      "symbol": "HITACHx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0xc8caf3D69b2b802dF5Aee05c41a1b50f7408C56C"
+          },
+          "10": {
+            "address": "0xc8caf3D69b2b802dF5Aee05c41a1b50f7408C56C"
+          },
+          "56": {
+            "address": "0xc8caf3D69b2b802dF5Aee05c41a1b50f7408C56C"
+          },
+          "999": {
+            "address": "0xc8caf3D69b2b802dF5Aee05c41a1b50f7408C56C"
+          },
+          "42161": {
+            "address": "0xc8caf3D69b2b802dF5Aee05c41a1b50f7408C56C"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/HITACHx.png"
     },
     {
       "chainId": 143,
@@ -20546,6 +20845,36 @@
     },
     {
       "chainId": 143,
+      "address": "0xB5702a8a3f088bF24c76221787aF05601faa3320",
+      "name": "Hyundai Motor xStock",
+      "symbol": "HYUNDx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0xB5702a8a3f088bF24c76221787aF05601faa3320"
+          },
+          "10": {
+            "address": "0xB5702a8a3f088bF24c76221787aF05601faa3320"
+          },
+          "56": {
+            "address": "0xB5702a8a3f088bF24c76221787aF05601faa3320"
+          },
+          "999": {
+            "address": "0xB5702a8a3f088bF24c76221787aF05601faa3320"
+          },
+          "42161": {
+            "address": "0xB5702a8a3f088bF24c76221787aF05601faa3320"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/HYUNDx.png"
+    },
+    {
+      "chainId": 143,
       "address": "0x634Fd9cDab5444813630b190EeA1F477FF367F4c",
       "name": "Hyatt Hotels xStock",
       "symbol": "Hx",
@@ -20607,6 +20936,36 @@
     },
     {
       "chainId": 143,
+      "address": "0x50ba4E5bC1C391a503f4d435e9B26C42AAFB1099",
+      "name": "Iambic Therapeutics xStock",
+      "symbol": "IAMx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x50ba4E5bC1C391a503f4d435e9B26C42AAFB1099"
+          },
+          "10": {
+            "address": "0x50ba4E5bC1C391a503f4d435e9B26C42AAFB1099"
+          },
+          "56": {
+            "address": "0x50ba4E5bC1C391a503f4d435e9B26C42AAFB1099"
+          },
+          "999": {
+            "address": "0x50ba4E5bC1C391a503f4d435e9B26C42AAFB1099"
+          },
+          "42161": {
+            "address": "0x50ba4E5bC1C391a503f4d435e9B26C42AAFB1099"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/IAMx.png"
+    },
+    {
+      "chainId": 143,
       "address": "0x9FB4aB83b4332EeA439Bc1D12028449edB2e0B0C",
       "name": "Iberdrola xStock",
       "symbol": "IBEx",
@@ -20634,6 +20993,36 @@
         }
       },
       "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/IBEx.png"
+    },
+    {
+      "chainId": 143,
+      "address": "0x95712b9F61b0826e96E2C13E644c4702c1bD8136",
+      "name": "Ibiden xStock",
+      "symbol": "IBIDENx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x95712b9F61b0826e96E2C13E644c4702c1bD8136"
+          },
+          "10": {
+            "address": "0x95712b9F61b0826e96E2C13E644c4702c1bD8136"
+          },
+          "56": {
+            "address": "0x95712b9F61b0826e96E2C13E644c4702c1bD8136"
+          },
+          "999": {
+            "address": "0x95712b9F61b0826e96E2C13E644c4702c1bD8136"
+          },
+          "42161": {
+            "address": "0x95712b9F61b0826e96E2C13E644c4702c1bD8136"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/IBIDENx.png"
     },
     {
       "chainId": 143,
@@ -21104,7 +21493,6 @@
         "xstocks"
       ],
       "extensions": {
-        "coinGeckoId": "s-p-small-cap-xstock",
         "crossChainAddresses": {
           "1": {
             "address": "0xAA28cB97D7f7E172f54deE950743886D2d65447d"
@@ -22988,6 +23376,36 @@
     },
     {
       "chainId": 143,
+      "address": "0x4adDfDf1Fe52EeFefb987609C5C7bAcd74D146Bf",
+      "name": "Kakao xStock",
+      "symbol": "KAKAOx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x4adDfDf1Fe52EeFefb987609C5C7bAcd74D146Bf"
+          },
+          "10": {
+            "address": "0x4adDfDf1Fe52EeFefb987609C5C7bAcd74D146Bf"
+          },
+          "56": {
+            "address": "0x4adDfDf1Fe52EeFefb987609C5C7bAcd74D146Bf"
+          },
+          "999": {
+            "address": "0x4adDfDf1Fe52EeFefb987609C5C7bAcd74D146Bf"
+          },
+          "42161": {
+            "address": "0x4adDfDf1Fe52EeFefb987609C5C7bAcd74D146Bf"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/KAKAOx.png"
+    },
+    {
+      "chainId": 143,
       "address": "0xa7Aa53E44EF77ed910Cbd1a06aC4c8bD36Ca18f5",
       "name": "KBC xStock",
       "symbol": "KBCx",
@@ -23015,6 +23433,36 @@
         }
       },
       "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/KBCx.png"
+    },
+    {
+      "chainId": 143,
+      "address": "0xcebd596D48F16453590b8EcD3b6Ad1a63855bE6A",
+      "name": "Kingboard Laminates xStock",
+      "symbol": "KBLAMx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0xcebd596D48F16453590b8EcD3b6Ad1a63855bE6A"
+          },
+          "10": {
+            "address": "0xcebd596D48F16453590b8EcD3b6Ad1a63855bE6A"
+          },
+          "56": {
+            "address": "0xcebd596D48F16453590b8EcD3b6Ad1a63855bE6A"
+          },
+          "999": {
+            "address": "0xcebd596D48F16453590b8EcD3b6Ad1a63855bE6A"
+          },
+          "42161": {
+            "address": "0xcebd596D48F16453590b8EcD3b6Ad1a63855bE6A"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/KBLAMx.png"
     },
     {
       "chainId": 143,
@@ -23959,6 +24407,36 @@
     },
     {
       "chainId": 143,
+      "address": "0xD26d8F262131a28f12ba49D54EEfA2bdC28658f5",
+      "name": "Kyivstar xStock",
+      "symbol": "KYIVx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0xD26d8F262131a28f12ba49D54EEfA2bdC28658f5"
+          },
+          "10": {
+            "address": "0xD26d8F262131a28f12ba49D54EEfA2bdC28658f5"
+          },
+          "56": {
+            "address": "0xD26d8F262131a28f12ba49D54EEfA2bdC28658f5"
+          },
+          "999": {
+            "address": "0xD26d8F262131a28f12ba49D54EEfA2bdC28658f5"
+          },
+          "42161": {
+            "address": "0xD26d8F262131a28f12ba49D54EEfA2bdC28658f5"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/KYIVx.png"
+    },
+    {
+      "chainId": 143,
       "address": "0x107C88059e33bd73b803704E58c7dd20a1e38E12",
       "name": "Lithia Motors xStock",
       "symbol": "LADx",
@@ -24384,6 +24862,66 @@
     },
     {
       "chainId": 143,
+      "address": "0xD5E855468dFA3af393CFB2fE9f6eD36179a72276",
+      "name": "LG Chem xStock",
+      "symbol": "LGCHEx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0xD5E855468dFA3af393CFB2fE9f6eD36179a72276"
+          },
+          "10": {
+            "address": "0xD5E855468dFA3af393CFB2fE9f6eD36179a72276"
+          },
+          "56": {
+            "address": "0xD5E855468dFA3af393CFB2fE9f6eD36179a72276"
+          },
+          "999": {
+            "address": "0xD5E855468dFA3af393CFB2fE9f6eD36179a72276"
+          },
+          "42161": {
+            "address": "0xD5E855468dFA3af393CFB2fE9f6eD36179a72276"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/LGCHEx.png"
+    },
+    {
+      "chainId": 143,
+      "address": "0x9Af68930279f14D81C5cDafb98E1FaB0d49ac38A",
+      "name": "LG Electronics xStock",
+      "symbol": "LGELCx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x9Af68930279f14D81C5cDafb98E1FaB0d49ac38A"
+          },
+          "10": {
+            "address": "0x9Af68930279f14D81C5cDafb98E1FaB0d49ac38A"
+          },
+          "56": {
+            "address": "0x9Af68930279f14D81C5cDafb98E1FaB0d49ac38A"
+          },
+          "999": {
+            "address": "0x9Af68930279f14D81C5cDafb98E1FaB0d49ac38A"
+          },
+          "42161": {
+            "address": "0x9Af68930279f14D81C5cDafb98E1FaB0d49ac38A"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/LGELCx.png"
+    },
+    {
+      "chainId": 143,
       "address": "0x03aC0Bb00bD0b45662B3b39428FF2EFdB9126E87",
       "name": "Legal & General xStock",
       "symbol": "LGENx",
@@ -24411,6 +24949,36 @@
         }
       },
       "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/LGENx.png"
+    },
+    {
+      "chainId": 143,
+      "address": "0x4A1ED6cf09e5Acbcceb3dabEAf04bE6604AAF9F0",
+      "name": "LG Energy Solution xStock",
+      "symbol": "LGESLx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x4A1ED6cf09e5Acbcceb3dabEAf04bE6604AAF9F0"
+          },
+          "10": {
+            "address": "0x4A1ED6cf09e5Acbcceb3dabEAf04bE6604AAF9F0"
+          },
+          "56": {
+            "address": "0x4A1ED6cf09e5Acbcceb3dabEAf04bE6604AAF9F0"
+          },
+          "999": {
+            "address": "0x4A1ED6cf09e5Acbcceb3dabEAf04bE6604AAF9F0"
+          },
+          "42161": {
+            "address": "0x4A1ED6cf09e5Acbcceb3dabEAf04bE6604AAF9F0"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/LGESLx.png"
     },
     {
       "chainId": 143,
@@ -24472,6 +25040,36 @@
         }
       },
       "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/LHx.png"
+    },
+    {
+      "chainId": 143,
+      "address": "0x089a6920aB1b52f7711461e5f2231f14cBD51152",
+      "name": "Li Auto xStock",
+      "symbol": "LIAUTOx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x089a6920aB1b52f7711461e5f2231f14cBD51152"
+          },
+          "10": {
+            "address": "0x089a6920aB1b52f7711461e5f2231f14cBD51152"
+          },
+          "56": {
+            "address": "0x089a6920aB1b52f7711461e5f2231f14cBD51152"
+          },
+          "999": {
+            "address": "0x089a6920aB1b52f7711461e5f2231f14cBD51152"
+          },
+          "42161": {
+            "address": "0x089a6920aB1b52f7711461e5f2231f14cBD51152"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/LIAUTOx.png"
     },
     {
       "chainId": 143,
@@ -26390,6 +26988,36 @@
     },
     {
       "chainId": 143,
+      "address": "0xcA201E50Cb5A118C33613Dbd228E501c2E9ed6bC",
+      "name": "Mitsubishi Heavy Industries xStock",
+      "symbol": "MITSHIx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0xcA201E50Cb5A118C33613Dbd228E501c2E9ed6bC"
+          },
+          "10": {
+            "address": "0xcA201E50Cb5A118C33613Dbd228E501c2E9ed6bC"
+          },
+          "56": {
+            "address": "0xcA201E50Cb5A118C33613Dbd228E501c2E9ed6bC"
+          },
+          "999": {
+            "address": "0xcA201E50Cb5A118C33613Dbd228E501c2E9ed6bC"
+          },
+          "42161": {
+            "address": "0xcA201E50Cb5A118C33613Dbd228E501c2E9ed6bC"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/MITSHIx.png"
+    },
+    {
+      "chainId": 143,
       "address": "0x8Fa39Ff32B316E2296630aA05BDD6A4a2e4b7598",
       "name": "Mixue xStock",
       "symbol": "MIXUx",
@@ -26887,7 +27515,6 @@
         "xstocks"
       ],
       "extensions": {
-        "coinGeckoId": "vaneck-agribusiness-etf-xstock",
         "crossChainAddresses": {
           "1": {
             "address": "0x06A0138F8c3e5110fd98e34a4473Fb08F1304b87"
@@ -27972,6 +28599,66 @@
     },
     {
       "chainId": 143,
+      "address": "0x2fe983dc8D30b321E378e4e94c9932ae82a23681",
+      "name": "Mitsubishi UFJ Financial xStock",
+      "symbol": "MUFGJPx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x2fe983dc8D30b321E378e4e94c9932ae82a23681"
+          },
+          "10": {
+            "address": "0x2fe983dc8D30b321E378e4e94c9932ae82a23681"
+          },
+          "56": {
+            "address": "0x2fe983dc8D30b321E378e4e94c9932ae82a23681"
+          },
+          "999": {
+            "address": "0x2fe983dc8D30b321E378e4e94c9932ae82a23681"
+          },
+          "42161": {
+            "address": "0x2fe983dc8D30b321E378e4e94c9932ae82a23681"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/MUFGJPx.png"
+    },
+    {
+      "chainId": 143,
+      "address": "0x21F539920fD06C186ccCA4b1de9eEF90e70BDA48",
+      "name": "Murata Manufacturing xStock",
+      "symbol": "MURATAx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x21F539920fD06C186ccCA4b1de9eEF90e70BDA48"
+          },
+          "10": {
+            "address": "0x21F539920fD06C186ccCA4b1de9eEF90e70BDA48"
+          },
+          "56": {
+            "address": "0x21F539920fD06C186ccCA4b1de9eEF90e70BDA48"
+          },
+          "999": {
+            "address": "0x21F539920fD06C186ccCA4b1de9eEF90e70BDA48"
+          },
+          "42161": {
+            "address": "0x21F539920fD06C186ccCA4b1de9eEF90e70BDA48"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/MURATAx.png"
+    },
+    {
+      "chainId": 143,
       "address": "0xFE2300524257c05b3a505e3F913Bf3Fc59E7B5C2",
       "name": "Murphy USA xStock",
       "symbol": "MUSAx",
@@ -28182,6 +28869,36 @@
         }
       },
       "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/Mx.png"
+    },
+    {
+      "chainId": 143,
+      "address": "0x3Db2CA882FD1e05E4aF5BC269760aef8e73f5d3B",
+      "name": "NAVER xStock",
+      "symbol": "NAVERx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x3Db2CA882FD1e05E4aF5BC269760aef8e73f5d3B"
+          },
+          "10": {
+            "address": "0x3Db2CA882FD1e05E4aF5BC269760aef8e73f5d3B"
+          },
+          "56": {
+            "address": "0x3Db2CA882FD1e05E4aF5BC269760aef8e73f5d3B"
+          },
+          "999": {
+            "address": "0x3Db2CA882FD1e05E4aF5BC269760aef8e73f5d3B"
+          },
+          "42161": {
+            "address": "0x3Db2CA882FD1e05E4aF5BC269760aef8e73f5d3B"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/NAVERx.png"
     },
     {
       "chainId": 143,
@@ -29283,6 +30000,36 @@
         }
       },
       "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/NTRSx.png"
+    },
+    {
+      "chainId": 143,
+      "address": "0x21f23fa1e10e3cD45819F7436D4A0D8D6517133d",
+      "name": "NTT xStock",
+      "symbol": "NTTJPx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x21f23fa1e10e3cD45819F7436D4A0D8D6517133d"
+          },
+          "10": {
+            "address": "0x21f23fa1e10e3cD45819F7436D4A0D8D6517133d"
+          },
+          "56": {
+            "address": "0x21f23fa1e10e3cD45819F7436D4A0D8D6517133d"
+          },
+          "999": {
+            "address": "0x21f23fa1e10e3cD45819F7436D4A0D8D6517133d"
+          },
+          "42161": {
+            "address": "0x21f23fa1e10e3cD45819F7436D4A0D8D6517133d"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/NTTJPx.png"
     },
     {
       "chainId": 143,
@@ -30844,6 +31591,36 @@
     },
     {
       "chainId": 143,
+      "address": "0xF6F5de28C4C52004fB632D4E71a07836788F021C",
+      "name": "Panasonic xStock",
+      "symbol": "PANSNCx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0xF6F5de28C4C52004fB632D4E71a07836788F021C"
+          },
+          "10": {
+            "address": "0xF6F5de28C4C52004fB632D4E71a07836788F021C"
+          },
+          "56": {
+            "address": "0xF6F5de28C4C52004fB632D4E71a07836788F021C"
+          },
+          "999": {
+            "address": "0xF6F5de28C4C52004fB632D4E71a07836788F021C"
+          },
+          "42161": {
+            "address": "0xF6F5de28C4C52004fB632D4E71a07836788F021C"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/PANSNCx.png"
+    },
+    {
+      "chainId": 143,
       "address": "0xe12BB32D77BE4DB10DDC82088b230D35d097E9C5",
       "name": "Palo Alto Networks xStock",
       "symbol": "PANWx",
@@ -31329,6 +32106,36 @@
         }
       },
       "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/PEPx.png"
+    },
+    {
+      "chainId": 143,
+      "address": "0x43A522950FDaA25Cd78704dE5c2435BC5D400935",
+      "name": "PetroChina xStock",
+      "symbol": "PETRCHx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x43A522950FDaA25Cd78704dE5c2435BC5D400935"
+          },
+          "10": {
+            "address": "0x43A522950FDaA25Cd78704dE5c2435BC5D400935"
+          },
+          "56": {
+            "address": "0x43A522950FDaA25Cd78704dE5c2435BC5D400935"
+          },
+          "999": {
+            "address": "0x43A522950FDaA25Cd78704dE5c2435BC5D400935"
+          },
+          "42161": {
+            "address": "0x43A522950FDaA25Cd78704dE5c2435BC5D400935"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/PETRCHx.png"
     },
     {
       "chainId": 143,
@@ -36960,6 +37767,36 @@
     },
     {
       "chainId": 143,
+      "address": "0xD76c367C8cBdd0829bA71D9F44F9f9f35c80D275",
+      "name": "SK xStock",
+      "symbol": "SKINCx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0xD76c367C8cBdd0829bA71D9F44F9f9f35c80D275"
+          },
+          "10": {
+            "address": "0xD76c367C8cBdd0829bA71D9F44F9f9f35c80D275"
+          },
+          "56": {
+            "address": "0xD76c367C8cBdd0829bA71D9F44F9f9f35c80D275"
+          },
+          "999": {
+            "address": "0xD76c367C8cBdd0829bA71D9F44F9f9f35c80D275"
+          },
+          "42161": {
+            "address": "0xD76c367C8cBdd0829bA71D9F44F9f9f35c80D275"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/SKINCx.png"
+    },
+    {
+      "chainId": 143,
       "address": "0x6f659D89c556a3a2701E17EE05A47A2dC394825F",
       "name": "GraniteShares 2x Long SK Hynix Daily ETF xStock",
       "symbol": "SKUUx",
@@ -37167,6 +38004,36 @@
     },
     {
       "chainId": 143,
+      "address": "0x8d025dd801d708D5782EED07a8e3ae29FC22c0E6",
+      "name": "Samsung Electro-Mechanics xStock",
+      "symbol": "SMEMCx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x8d025dd801d708D5782EED07a8e3ae29FC22c0E6"
+          },
+          "10": {
+            "address": "0x8d025dd801d708D5782EED07a8e3ae29FC22c0E6"
+          },
+          "56": {
+            "address": "0x8d025dd801d708D5782EED07a8e3ae29FC22c0E6"
+          },
+          "999": {
+            "address": "0x8d025dd801d708D5782EED07a8e3ae29FC22c0E6"
+          },
+          "42161": {
+            "address": "0x8d025dd801d708D5782EED07a8e3ae29FC22c0E6"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/SMEMCx.png"
+    },
+    {
+      "chainId": 143,
       "address": "0x1284727754C6fd8840BcBA4538D7bA8cEEed6585",
       "name": "The Scotts Miracle Gro xStock",
       "symbol": "SMGx",
@@ -37335,6 +38202,36 @@
         }
       },
       "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/SMRx.png"
+    },
+    {
+      "chainId": 143,
+      "address": "0x5C84Ea6b72102f321e1109B71235236d4043E999",
+      "name": "Samsung Electronics xStock",
+      "symbol": "SMSNGx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x5C84Ea6b72102f321e1109B71235236d4043E999"
+          },
+          "10": {
+            "address": "0x5C84Ea6b72102f321e1109B71235236d4043E999"
+          },
+          "56": {
+            "address": "0x5C84Ea6b72102f321e1109B71235236d4043E999"
+          },
+          "999": {
+            "address": "0x5C84Ea6b72102f321e1109B71235236d4043E999"
+          },
+          "42161": {
+            "address": "0x5C84Ea6b72102f321e1109B71235236d4043E999"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/SMSNGx.png"
     },
     {
       "chainId": 143,
@@ -37762,6 +38659,36 @@
         }
       },
       "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/SOFIx.png"
+    },
+    {
+      "chainId": 143,
+      "address": "0x7a32dcB310962cf195363F48383B0F4732BAf9dE",
+      "name": "SoftBank xStock",
+      "symbol": "SOFTBx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x7a32dcB310962cf195363F48383B0F4732BAf9dE"
+          },
+          "10": {
+            "address": "0x7a32dcB310962cf195363F48383B0F4732BAf9dE"
+          },
+          "56": {
+            "address": "0x7a32dcB310962cf195363F48383B0F4732BAf9dE"
+          },
+          "999": {
+            "address": "0x7a32dcB310962cf195363F48383B0F4732BAf9dE"
+          },
+          "42161": {
+            "address": "0x7a32dcB310962cf195363F48383B0F4732BAf9dE"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/SOFTBx.png"
     },
     {
       "chainId": 143,
@@ -40592,6 +41519,36 @@
     },
     {
       "chainId": 143,
+      "address": "0x13beb4b7a816FB2e68ef59467269235Fa0671BA6",
+      "name": "Toyota Motor xStock",
+      "symbol": "TOYOTAx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x13beb4b7a816FB2e68ef59467269235Fa0671BA6"
+          },
+          "10": {
+            "address": "0x13beb4b7a816FB2e68ef59467269235Fa0671BA6"
+          },
+          "56": {
+            "address": "0x13beb4b7a816FB2e68ef59467269235Fa0671BA6"
+          },
+          "999": {
+            "address": "0x13beb4b7a816FB2e68ef59467269235Fa0671BA6"
+          },
+          "42161": {
+            "address": "0x13beb4b7a816FB2e68ef59467269235Fa0671BA6"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/TOYOTAx.png"
+    },
+    {
+      "chainId": 143,
       "address": "0x2Ff5218C282b3753baA17bcaeb94aB6BE5A38903",
       "name": "TPG xStock",
       "symbol": "TPGx",
@@ -42674,6 +43631,12 @@
             "address": "0xBaC2588D2272fF6E5826E2882042Fa2926039CBa"
           },
           "56": {
+            "address": "0xBaC2588D2272fF6E5826E2882042Fa2926039CBa"
+          },
+          "999": {
+            "address": "0xBaC2588D2272fF6E5826E2882042Fa2926039CBa"
+          },
+          "42161": {
             "address": "0xBaC2588D2272fF6E5826E2882042Fa2926039CBa"
           }
         }
@@ -45228,6 +46191,36 @@
     },
     {
       "chainId": 143,
+      "address": "0x756770B0970095C29c20CA84479e8c7a1fADf738",
+      "name": "WuXi AppTec xStock",
+      "symbol": "WXAPTx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x756770B0970095C29c20CA84479e8c7a1fADf738"
+          },
+          "10": {
+            "address": "0x756770B0970095C29c20CA84479e8c7a1fADf738"
+          },
+          "56": {
+            "address": "0x756770B0970095C29c20CA84479e8c7a1fADf738"
+          },
+          "999": {
+            "address": "0x756770B0970095C29c20CA84479e8c7a1fADf738"
+          },
+          "42161": {
+            "address": "0x756770B0970095C29c20CA84479e8c7a1fADf738"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/WXAPTx.png"
+    },
+    {
+      "chainId": 143,
       "address": "0x2b507fb27f0626BFaB890a5CfB6e2443F2Eeb814",
       "name": "WuXi XDC Cayman xStock",
       "symbol": "WXXDCx",
@@ -45888,6 +46881,36 @@
         }
       },
       "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/YUMx.png"
+    },
+    {
+      "chainId": 143,
+      "address": "0xeD08029D348324C1cD6189EB22B3f3956eCDAcdD",
+      "name": "Z.AI xStock",
+      "symbol": "Z.AIx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0xeD08029D348324C1cD6189EB22B3f3956eCDAcdD"
+          },
+          "10": {
+            "address": "0xeD08029D348324C1cD6189EB22B3f3956eCDAcdD"
+          },
+          "56": {
+            "address": "0xeD08029D348324C1cD6189EB22B3f3956eCDAcdD"
+          },
+          "999": {
+            "address": "0xeD08029D348324C1cD6189EB22B3f3956eCDAcdD"
+          },
+          "42161": {
+            "address": "0xeD08029D348324C1cD6189EB22B3f3956eCDAcdD"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/Z.AIx.png"
     },
     {
       "chainId": 143,
@@ -52911,6 +53934,36 @@
     },
     {
       "chainId": 143,
+      "address": "0x0d036D32C0d0920685Ed45F5bF59E2C51C5614be",
+      "name": "Wrapped BeOne Medicines xStock",
+      "symbol": "wBEONEx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x0d036D32C0d0920685Ed45F5bF59E2C51C5614be"
+          },
+          "10": {
+            "address": "0x0d036D32C0d0920685Ed45F5bF59E2C51C5614be"
+          },
+          "56": {
+            "address": "0x0d036D32C0d0920685Ed45F5bF59E2C51C5614be"
+          },
+          "999": {
+            "address": "0x0d036D32C0d0920685Ed45F5bF59E2C51C5614be"
+          },
+          "42161": {
+            "address": "0x0d036D32C0d0920685Ed45F5bF59E2C51C5614be"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/BEONEx.png"
+    },
+    {
+      "chainId": 143,
       "address": "0x6458a63924D96c8835F0fd1C083ea8dd5231b0db",
       "name": "Wrapped Brookfield Renewable xStock",
       "symbol": "wBEPCx",
@@ -53538,6 +54591,33 @@
         }
       },
       "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/BLSHx.png"
+    },
+    {
+      "chainId": 143,
+      "address": "0x537E1b690069448709Fc6D424722a93c20047Ce6",
+      "name": "Wrapped BitMine Immersion Technologies Series A Perpetual Preferred xStock",
+      "symbol": "wBMNPx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x537E1b690069448709Fc6D424722a93c20047Ce6"
+          },
+          "10": {
+            "address": "0x537E1b690069448709Fc6D424722a93c20047Ce6"
+          },
+          "56": {
+            "address": "0x537E1b690069448709Fc6D424722a93c20047Ce6"
+          },
+          "42161": {
+            "address": "0x537E1b690069448709Fc6D424722a93c20047Ce6"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/BMNPx.png"
     },
     {
       "chainId": 143,
@@ -55078,6 +56158,33 @@
     },
     {
       "chainId": 143,
+      "address": "0xD3df6A27492e7B0eeD62f5192aEF8282915ccEF5",
+      "name": "Wrapped Cboe Global Markets xStock",
+      "symbol": "wCBOEx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0xD3df6A27492e7B0eeD62f5192aEF8282915ccEF5"
+          },
+          "10": {
+            "address": "0xD3df6A27492e7B0eeD62f5192aEF8282915ccEF5"
+          },
+          "56": {
+            "address": "0xD3df6A27492e7B0eeD62f5192aEF8282915ccEF5"
+          },
+          "42161": {
+            "address": "0xD3df6A27492e7B0eeD62f5192aEF8282915ccEF5"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/CBOEx.png"
+    },
+    {
+      "chainId": 143,
       "address": "0x410639843B58FCD906607A2681bE3FBF6f081627",
       "name": "Wrapped CBRE xStock",
       "symbol": "wCBREx",
@@ -56542,6 +57649,36 @@
     },
     {
       "chainId": 143,
+      "address": "0xff748cD382b8A563b056C2d08598dD0Ff09691ea",
+      "name": "Wrapped China Mobile xStock",
+      "symbol": "wCMOBIx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0xff748cD382b8A563b056C2d08598dD0Ff09691ea"
+          },
+          "10": {
+            "address": "0xff748cD382b8A563b056C2d08598dD0Ff09691ea"
+          },
+          "56": {
+            "address": "0xff748cD382b8A563b056C2d08598dD0Ff09691ea"
+          },
+          "999": {
+            "address": "0xff748cD382b8A563b056C2d08598dD0Ff09691ea"
+          },
+          "42161": {
+            "address": "0xff748cD382b8A563b056C2d08598dD0Ff09691ea"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/CMOBIx.png"
+    },
+    {
+      "chainId": 143,
       "address": "0x1D4e775437A6Dbb6890B13BD34Aa8878acEb7E55",
       "name": "Wrapped CMS Energy xStock",
       "symbol": "wCMSx",
@@ -56704,6 +57841,36 @@
         }
       },
       "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/CNMx.png"
+    },
+    {
+      "chainId": 143,
+      "address": "0x1a22acAE6498E679d77405A7EefEE1204AD58AB3",
+      "name": "Wrapped CNOOC xStock",
+      "symbol": "wCNOOCx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x1a22acAE6498E679d77405A7EefEE1204AD58AB3"
+          },
+          "10": {
+            "address": "0x1a22acAE6498E679d77405A7EefEE1204AD58AB3"
+          },
+          "56": {
+            "address": "0x1a22acAE6498E679d77405A7EefEE1204AD58AB3"
+          },
+          "999": {
+            "address": "0x1a22acAE6498E679d77405A7EefEE1204AD58AB3"
+          },
+          "42161": {
+            "address": "0x1a22acAE6498E679d77405A7EefEE1204AD58AB3"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/CNOOCx.png"
     },
     {
       "chainId": 143,
@@ -63736,6 +64903,36 @@
     },
     {
       "chainId": 143,
+      "address": "0x7756450806ef5902c67e4fE9187E28C54a7D63fB",
+      "name": "Wrapped Furukawa Electric xStock",
+      "symbol": "wFURKWx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x7756450806ef5902c67e4fE9187E28C54a7D63fB"
+          },
+          "10": {
+            "address": "0x7756450806ef5902c67e4fE9187E28C54a7D63fB"
+          },
+          "56": {
+            "address": "0x7756450806ef5902c67e4fE9187E28C54a7D63fB"
+          },
+          "999": {
+            "address": "0x7756450806ef5902c67e4fE9187E28C54a7D63fB"
+          },
+          "42161": {
+            "address": "0x7756450806ef5902c67e4fE9187E28C54a7D63fB"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/FURKWx.png"
+    },
+    {
+      "chainId": 143,
       "address": "0xd962D6E0428D9E7Ccd75Ec6667664F60f06dFDE8",
       "name": "Wrapped Forward Industries xStock",
       "symbol": "wFWDIx",
@@ -65374,6 +66571,66 @@
     },
     {
       "chainId": 143,
+      "address": "0x94B942d715c920c99fbBA280dFA77b046F2a0e76",
+      "name": "Wrapped HANMI Semiconductor xStock",
+      "symbol": "wHANMSx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x94B942d715c920c99fbBA280dFA77b046F2a0e76"
+          },
+          "10": {
+            "address": "0x94B942d715c920c99fbBA280dFA77b046F2a0e76"
+          },
+          "56": {
+            "address": "0x94B942d715c920c99fbBA280dFA77b046F2a0e76"
+          },
+          "999": {
+            "address": "0x94B942d715c920c99fbBA280dFA77b046F2a0e76"
+          },
+          "42161": {
+            "address": "0x94B942d715c920c99fbBA280dFA77b046F2a0e76"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/HANMSx.png"
+    },
+    {
+      "chainId": 143,
+      "address": "0x82F8FfAED4FB55Fd3c9239cE03292f7F2Bd059dd",
+      "name": "Wrapped Hanwha Systems xStock",
+      "symbol": "wHANWHAx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x82F8FfAED4FB55Fd3c9239cE03292f7F2Bd059dd"
+          },
+          "10": {
+            "address": "0x82F8FfAED4FB55Fd3c9239cE03292f7F2Bd059dd"
+          },
+          "56": {
+            "address": "0x82F8FfAED4FB55Fd3c9239cE03292f7F2Bd059dd"
+          },
+          "999": {
+            "address": "0x82F8FfAED4FB55Fd3c9239cE03292f7F2Bd059dd"
+          },
+          "42161": {
+            "address": "0x82F8FfAED4FB55Fd3c9239cE03292f7F2Bd059dd"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/HANWHAx.png"
+    },
+    {
+      "chainId": 143,
       "address": "0xA38AEC2813eEfBB180fb02e91312cd4e1737cBDa",
       "name": "Wrapped Hasbro xStock",
       "symbol": "wHASx",
@@ -65509,6 +66766,36 @@
         }
       },
       "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/HCAx.png"
+    },
+    {
+      "chainId": 143,
+      "address": "0xeB6A177f3C82400E08F450563292484097Fd56D5",
+      "name": "Wrapped HD Korea Shipbuilding & Offshore Engineering xStock",
+      "symbol": "wHDKSOx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0xeB6A177f3C82400E08F450563292484097Fd56D5"
+          },
+          "10": {
+            "address": "0xeB6A177f3C82400E08F450563292484097Fd56D5"
+          },
+          "56": {
+            "address": "0xeB6A177f3C82400E08F450563292484097Fd56D5"
+          },
+          "999": {
+            "address": "0xeB6A177f3C82400E08F450563292484097Fd56D5"
+          },
+          "42161": {
+            "address": "0xeB6A177f3C82400E08F450563292484097Fd56D5"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/HDKSOx.png"
     },
     {
       "chainId": 143,
@@ -65821,6 +67108,36 @@
         }
       },
       "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/HIMSx.png"
+    },
+    {
+      "chainId": 143,
+      "address": "0x8Dd16E38566303f710F0a2e776f0f1447aCE9405",
+      "name": "Wrapped Hitachi xStock",
+      "symbol": "wHITACHx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x8Dd16E38566303f710F0a2e776f0f1447aCE9405"
+          },
+          "10": {
+            "address": "0x8Dd16E38566303f710F0a2e776f0f1447aCE9405"
+          },
+          "56": {
+            "address": "0x8Dd16E38566303f710F0a2e776f0f1447aCE9405"
+          },
+          "999": {
+            "address": "0x8Dd16E38566303f710F0a2e776f0f1447aCE9405"
+          },
+          "42161": {
+            "address": "0x8Dd16E38566303f710F0a2e776f0f1447aCE9405"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/HITACHx.png"
     },
     {
       "chainId": 143,
@@ -66862,6 +68179,36 @@
     },
     {
       "chainId": 143,
+      "address": "0x64311F9988197bC4895947a59Dd206b1f2416bDC",
+      "name": "Wrapped Hyundai Motor xStock",
+      "symbol": "wHYUNDx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x64311F9988197bC4895947a59Dd206b1f2416bDC"
+          },
+          "10": {
+            "address": "0x64311F9988197bC4895947a59Dd206b1f2416bDC"
+          },
+          "56": {
+            "address": "0x64311F9988197bC4895947a59Dd206b1f2416bDC"
+          },
+          "999": {
+            "address": "0x64311F9988197bC4895947a59Dd206b1f2416bDC"
+          },
+          "42161": {
+            "address": "0x64311F9988197bC4895947a59Dd206b1f2416bDC"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/HYUNDx.png"
+    },
+    {
+      "chainId": 143,
       "address": "0xE8d4C79b7778B0A9E6216331B11e076132900692",
       "name": "Wrapped Hyatt Hotels xStock",
       "symbol": "wHx",
@@ -66919,6 +68266,33 @@
     },
     {
       "chainId": 143,
+      "address": "0xd05608bA7aa34CA80cf56E7C58B11d1d8daF02f2",
+      "name": "Wrapped Iambic Therapeutics xStock",
+      "symbol": "wIAMx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0xd05608bA7aa34CA80cf56E7C58B11d1d8daF02f2"
+          },
+          "10": {
+            "address": "0xd05608bA7aa34CA80cf56E7C58B11d1d8daF02f2"
+          },
+          "56": {
+            "address": "0xd05608bA7aa34CA80cf56E7C58B11d1d8daF02f2"
+          },
+          "42161": {
+            "address": "0xd05608bA7aa34CA80cf56E7C58B11d1d8daF02f2"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/IAMx.png"
+    },
+    {
+      "chainId": 143,
       "address": "0xBA0Bd010521c1E5755d14C4251E0E659233cff47",
       "name": "Wrapped Iberdrola xStock",
       "symbol": "wIBEx",
@@ -66946,6 +68320,36 @@
         }
       },
       "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/IBEx.png"
+    },
+    {
+      "chainId": 143,
+      "address": "0xcFb0c48717D78a401c4643e66B26Cf6658912Fff",
+      "name": "Wrapped Ibiden xStock",
+      "symbol": "wIBIDENx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0xcFb0c48717D78a401c4643e66B26Cf6658912Fff"
+          },
+          "10": {
+            "address": "0xcFb0c48717D78a401c4643e66B26Cf6658912Fff"
+          },
+          "56": {
+            "address": "0xcFb0c48717D78a401c4643e66B26Cf6658912Fff"
+          },
+          "999": {
+            "address": "0xcFb0c48717D78a401c4643e66B26Cf6658912Fff"
+          },
+          "42161": {
+            "address": "0xcFb0c48717D78a401c4643e66B26Cf6658912Fff"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/IBIDENx.png"
     },
     {
       "chainId": 143,
@@ -69055,6 +70459,36 @@
     },
     {
       "chainId": 143,
+      "address": "0x47cFa20f67AFb36C21874F4f80750A17c4c06e3E",
+      "name": "Wrapped Kakao xStock",
+      "symbol": "wKAKAOx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x47cFa20f67AFb36C21874F4f80750A17c4c06e3E"
+          },
+          "10": {
+            "address": "0x47cFa20f67AFb36C21874F4f80750A17c4c06e3E"
+          },
+          "56": {
+            "address": "0x47cFa20f67AFb36C21874F4f80750A17c4c06e3E"
+          },
+          "999": {
+            "address": "0x47cFa20f67AFb36C21874F4f80750A17c4c06e3E"
+          },
+          "42161": {
+            "address": "0x47cFa20f67AFb36C21874F4f80750A17c4c06e3E"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/KAKAOx.png"
+    },
+    {
+      "chainId": 143,
       "address": "0xfb503872b7566A29375548CbBAbf7743F4A93537",
       "name": "Wrapped KBC xStock",
       "symbol": "wKBCx",
@@ -69082,6 +70516,36 @@
         }
       },
       "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/KBCx.png"
+    },
+    {
+      "chainId": 143,
+      "address": "0x1f5C4dCe6DB128911Af3F41B3e80bed435bCD0D2",
+      "name": "Wrapped Kingboard Laminates xStock",
+      "symbol": "wKBLAMx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x1f5C4dCe6DB128911Af3F41B3e80bed435bCD0D2"
+          },
+          "10": {
+            "address": "0x1f5C4dCe6DB128911Af3F41B3e80bed435bCD0D2"
+          },
+          "56": {
+            "address": "0x1f5C4dCe6DB128911Af3F41B3e80bed435bCD0D2"
+          },
+          "999": {
+            "address": "0x1f5C4dCe6DB128911Af3F41B3e80bed435bCD0D2"
+          },
+          "42161": {
+            "address": "0x1f5C4dCe6DB128911Af3F41B3e80bed435bCD0D2"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/KBLAMx.png"
     },
     {
       "chainId": 143,
@@ -69937,6 +71401,33 @@
     },
     {
       "chainId": 143,
+      "address": "0x5Ee51cc57d7f3677a01e8aEf2085D5d1891F92F9",
+      "name": "Wrapped Kyivstar xStock",
+      "symbol": "wKYIVx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x5Ee51cc57d7f3677a01e8aEf2085D5d1891F92F9"
+          },
+          "10": {
+            "address": "0x5Ee51cc57d7f3677a01e8aEf2085D5d1891F92F9"
+          },
+          "56": {
+            "address": "0x5Ee51cc57d7f3677a01e8aEf2085D5d1891F92F9"
+          },
+          "42161": {
+            "address": "0x5Ee51cc57d7f3677a01e8aEf2085D5d1891F92F9"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/KYIVx.png"
+    },
+    {
+      "chainId": 143,
       "address": "0xAfc0c3a7e627EE4607036998aE0761d7dE2d0bAb",
       "name": "Wrapped Lithia Motors xStock",
       "symbol": "wLADx",
@@ -70321,6 +71812,66 @@
     },
     {
       "chainId": 143,
+      "address": "0xEA7934bE6d0133034ecc26D4e0d11B13E304C783",
+      "name": "Wrapped LG Chem xStock",
+      "symbol": "wLGCHEx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0xEA7934bE6d0133034ecc26D4e0d11B13E304C783"
+          },
+          "10": {
+            "address": "0xEA7934bE6d0133034ecc26D4e0d11B13E304C783"
+          },
+          "56": {
+            "address": "0xEA7934bE6d0133034ecc26D4e0d11B13E304C783"
+          },
+          "999": {
+            "address": "0xEA7934bE6d0133034ecc26D4e0d11B13E304C783"
+          },
+          "42161": {
+            "address": "0xEA7934bE6d0133034ecc26D4e0d11B13E304C783"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/LGCHEx.png"
+    },
+    {
+      "chainId": 143,
+      "address": "0x5986621Ab4c5c393749bc9bEBA033D2be80eF3d6",
+      "name": "Wrapped LG Electronics xStock",
+      "symbol": "wLGELCx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x5986621Ab4c5c393749bc9bEBA033D2be80eF3d6"
+          },
+          "10": {
+            "address": "0x5986621Ab4c5c393749bc9bEBA033D2be80eF3d6"
+          },
+          "56": {
+            "address": "0x5986621Ab4c5c393749bc9bEBA033D2be80eF3d6"
+          },
+          "999": {
+            "address": "0x5986621Ab4c5c393749bc9bEBA033D2be80eF3d6"
+          },
+          "42161": {
+            "address": "0x5986621Ab4c5c393749bc9bEBA033D2be80eF3d6"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/LGELCx.png"
+    },
+    {
+      "chainId": 143,
       "address": "0x7a696f499b505aC4d13bDa290Cdf3d8b90a8Aaf2",
       "name": "Wrapped Legal & General xStock",
       "symbol": "wLGENx",
@@ -70348,6 +71899,36 @@
         }
       },
       "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/LGENx.png"
+    },
+    {
+      "chainId": 143,
+      "address": "0xB633816DE6bDC45E7685EC013C9857f61a0385F1",
+      "name": "Wrapped LG Energy Solution xStock",
+      "symbol": "wLGESLx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0xB633816DE6bDC45E7685EC013C9857f61a0385F1"
+          },
+          "10": {
+            "address": "0xB633816DE6bDC45E7685EC013C9857f61a0385F1"
+          },
+          "56": {
+            "address": "0xB633816DE6bDC45E7685EC013C9857f61a0385F1"
+          },
+          "999": {
+            "address": "0xB633816DE6bDC45E7685EC013C9857f61a0385F1"
+          },
+          "42161": {
+            "address": "0xB633816DE6bDC45E7685EC013C9857f61a0385F1"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/LGESLx.png"
     },
     {
       "chainId": 143,
@@ -70402,6 +71983,36 @@
         }
       },
       "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/LHx.png"
+    },
+    {
+      "chainId": 143,
+      "address": "0x744142f62d3daE17ac9b456326ABB993c916Ac3b",
+      "name": "Wrapped Li Auto xStock",
+      "symbol": "wLIAUTOx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x744142f62d3daE17ac9b456326ABB993c916Ac3b"
+          },
+          "10": {
+            "address": "0x744142f62d3daE17ac9b456326ABB993c916Ac3b"
+          },
+          "56": {
+            "address": "0x744142f62d3daE17ac9b456326ABB993c916Ac3b"
+          },
+          "999": {
+            "address": "0x744142f62d3daE17ac9b456326ABB993c916Ac3b"
+          },
+          "42161": {
+            "address": "0x744142f62d3daE17ac9b456326ABB993c916Ac3b"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/LIAUTOx.png"
     },
     {
       "chainId": 143,
@@ -72130,6 +73741,36 @@
     },
     {
       "chainId": 143,
+      "address": "0xA73E0a94E7f08E3F9E567dEF9F661666457F980C",
+      "name": "Wrapped Mitsubishi Heavy Industries xStock",
+      "symbol": "wMITSHIx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0xA73E0a94E7f08E3F9E567dEF9F661666457F980C"
+          },
+          "10": {
+            "address": "0xA73E0a94E7f08E3F9E567dEF9F661666457F980C"
+          },
+          "56": {
+            "address": "0xA73E0a94E7f08E3F9E567dEF9F661666457F980C"
+          },
+          "999": {
+            "address": "0xA73E0a94E7f08E3F9E567dEF9F661666457F980C"
+          },
+          "42161": {
+            "address": "0xA73E0a94E7f08E3F9E567dEF9F661666457F980C"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/MITSHIx.png"
+    },
+    {
+      "chainId": 143,
       "address": "0x1Bac76a12d8EccA6dBF4B0A146Da8870d50F04c9",
       "name": "Wrapped Mixue xStock",
       "symbol": "wMIXUx",
@@ -73570,6 +75211,66 @@
     },
     {
       "chainId": 143,
+      "address": "0x5C2cf87AB9Ef941238b82173495CB089b3d2aeF6",
+      "name": "Wrapped Mitsubishi UFJ Financial xStock",
+      "symbol": "wMUFGJPx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x5C2cf87AB9Ef941238b82173495CB089b3d2aeF6"
+          },
+          "10": {
+            "address": "0x5C2cf87AB9Ef941238b82173495CB089b3d2aeF6"
+          },
+          "56": {
+            "address": "0x5C2cf87AB9Ef941238b82173495CB089b3d2aeF6"
+          },
+          "999": {
+            "address": "0x5C2cf87AB9Ef941238b82173495CB089b3d2aeF6"
+          },
+          "42161": {
+            "address": "0x5C2cf87AB9Ef941238b82173495CB089b3d2aeF6"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/MUFGJPx.png"
+    },
+    {
+      "chainId": 143,
+      "address": "0x973269fd04447A1F2Af7AE80431b20AFc21B3B43",
+      "name": "Wrapped Murata Manufacturing xStock",
+      "symbol": "wMURATAx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x973269fd04447A1F2Af7AE80431b20AFc21B3B43"
+          },
+          "10": {
+            "address": "0x973269fd04447A1F2Af7AE80431b20AFc21B3B43"
+          },
+          "56": {
+            "address": "0x973269fd04447A1F2Af7AE80431b20AFc21B3B43"
+          },
+          "999": {
+            "address": "0x973269fd04447A1F2Af7AE80431b20AFc21B3B43"
+          },
+          "42161": {
+            "address": "0x973269fd04447A1F2Af7AE80431b20AFc21B3B43"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/MURATAx.png"
+    },
+    {
+      "chainId": 143,
       "address": "0xb2F83B92c6b8693C51DDFFb38388dEe89c1a127E",
       "name": "Wrapped Murphy USA xStock",
       "symbol": "wMUSAx",
@@ -73763,6 +75464,36 @@
         }
       },
       "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/Mx.png"
+    },
+    {
+      "chainId": 143,
+      "address": "0x9d4Df3E597fc8F952bA979cb7E3F21C26dDA5124",
+      "name": "Wrapped NAVER xStock",
+      "symbol": "wNAVERx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x9d4Df3E597fc8F952bA979cb7E3F21C26dDA5124"
+          },
+          "10": {
+            "address": "0x9d4Df3E597fc8F952bA979cb7E3F21C26dDA5124"
+          },
+          "56": {
+            "address": "0x9d4Df3E597fc8F952bA979cb7E3F21C26dDA5124"
+          },
+          "999": {
+            "address": "0x9d4Df3E597fc8F952bA979cb7E3F21C26dDA5124"
+          },
+          "42161": {
+            "address": "0x9d4Df3E597fc8F952bA979cb7E3F21C26dDA5124"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/NAVERx.png"
     },
     {
       "chainId": 143,
@@ -74756,6 +76487,36 @@
         }
       },
       "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/NTRSx.png"
+    },
+    {
+      "chainId": 143,
+      "address": "0xD1E80FE398d05FE005D82e54BC5e4aE36b5a549C",
+      "name": "Wrapped NTT xStock",
+      "symbol": "wNTTJPx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0xD1E80FE398d05FE005D82e54BC5e4aE36b5a549C"
+          },
+          "10": {
+            "address": "0xD1E80FE398d05FE005D82e54BC5e4aE36b5a549C"
+          },
+          "56": {
+            "address": "0xD1E80FE398d05FE005D82e54BC5e4aE36b5a549C"
+          },
+          "999": {
+            "address": "0xD1E80FE398d05FE005D82e54BC5e4aE36b5a549C"
+          },
+          "42161": {
+            "address": "0xD1E80FE398d05FE005D82e54BC5e4aE36b5a549C"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/NTTJPx.png"
     },
     {
       "chainId": 143,
@@ -76158,6 +77919,36 @@
     },
     {
       "chainId": 143,
+      "address": "0xd692140B6BE54FF694e9f57dDF12A178F04e6Ce9",
+      "name": "Wrapped Panasonic xStock",
+      "symbol": "wPANSNCx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0xd692140B6BE54FF694e9f57dDF12A178F04e6Ce9"
+          },
+          "10": {
+            "address": "0xd692140B6BE54FF694e9f57dDF12A178F04e6Ce9"
+          },
+          "56": {
+            "address": "0xd692140B6BE54FF694e9f57dDF12A178F04e6Ce9"
+          },
+          "999": {
+            "address": "0xd692140B6BE54FF694e9f57dDF12A178F04e6Ce9"
+          },
+          "42161": {
+            "address": "0xd692140B6BE54FF694e9f57dDF12A178F04e6Ce9"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/PANSNCx.png"
+    },
+    {
+      "chainId": 143,
       "address": "0xCfc43783146dCB2047F618Ee5B07AcabFcBf87a7",
       "name": "Wrapped Palo Alto Networks xStock",
       "symbol": "wPANWx",
@@ -76590,6 +78381,36 @@
         }
       },
       "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/PEPx.png"
+    },
+    {
+      "chainId": 143,
+      "address": "0xFc7e2C3a94e77f4C97aA73eb7DDB4A2EA52076b6",
+      "name": "Wrapped PetroChina xStock",
+      "symbol": "wPETRCHx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0xFc7e2C3a94e77f4C97aA73eb7DDB4A2EA52076b6"
+          },
+          "10": {
+            "address": "0xFc7e2C3a94e77f4C97aA73eb7DDB4A2EA52076b6"
+          },
+          "56": {
+            "address": "0xFc7e2C3a94e77f4C97aA73eb7DDB4A2EA52076b6"
+          },
+          "999": {
+            "address": "0xFc7e2C3a94e77f4C97aA73eb7DDB4A2EA52076b6"
+          },
+          "42161": {
+            "address": "0xFc7e2C3a94e77f4C97aA73eb7DDB4A2EA52076b6"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/PETRCHx.png"
     },
     {
       "chainId": 143,
@@ -81725,6 +83546,36 @@
     },
     {
       "chainId": 143,
+      "address": "0x9696eafB44c4FB8Ad1d0C107b6E979EBbcfbae08",
+      "name": "Wrapped SK xStock",
+      "symbol": "wSKINCx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x9696eafB44c4FB8Ad1d0C107b6E979EBbcfbae08"
+          },
+          "10": {
+            "address": "0x9696eafB44c4FB8Ad1d0C107b6E979EBbcfbae08"
+          },
+          "56": {
+            "address": "0x9696eafB44c4FB8Ad1d0C107b6E979EBbcfbae08"
+          },
+          "999": {
+            "address": "0x9696eafB44c4FB8Ad1d0C107b6E979EBbcfbae08"
+          },
+          "42161": {
+            "address": "0x9696eafB44c4FB8Ad1d0C107b6E979EBbcfbae08"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/SKINCx.png"
+    },
+    {
+      "chainId": 143,
       "address": "0x55AE61908e57ac22F935562E63F2858fde0bA7E4",
       "name": "Wrapped GraniteShares 2x Long SK Hynix Daily ETF xStock",
       "symbol": "wSKUUx",
@@ -81911,6 +83762,36 @@
     },
     {
       "chainId": 143,
+      "address": "0x1d4FB3AEa7EfB04Ffa18aA708E2E044A6d44e580",
+      "name": "Wrapped Samsung Electro-Mechanics xStock",
+      "symbol": "wSMEMCx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x1d4FB3AEa7EfB04Ffa18aA708E2E044A6d44e580"
+          },
+          "10": {
+            "address": "0x1d4FB3AEa7EfB04Ffa18aA708E2E044A6d44e580"
+          },
+          "56": {
+            "address": "0x1d4FB3AEa7EfB04Ffa18aA708E2E044A6d44e580"
+          },
+          "999": {
+            "address": "0x1d4FB3AEa7EfB04Ffa18aA708E2E044A6d44e580"
+          },
+          "42161": {
+            "address": "0x1d4FB3AEa7EfB04Ffa18aA708E2E044A6d44e580"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/SMEMCx.png"
+    },
+    {
+      "chainId": 143,
       "address": "0x5A577Db4C361f0596Dba772122F48c654EDC4124",
       "name": "Wrapped The Scotts Miracle Gro xStock",
       "symbol": "wSMGx",
@@ -82071,6 +83952,36 @@
         }
       },
       "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/SMRx.png"
+    },
+    {
+      "chainId": 143,
+      "address": "0x736eE1d7FDD19902BF1F1cE6e62Df7Eb4006867A",
+      "name": "Wrapped Samsung Electronics xStock",
+      "symbol": "wSMSNGx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x736eE1d7FDD19902BF1F1cE6e62Df7Eb4006867A"
+          },
+          "10": {
+            "address": "0x736eE1d7FDD19902BF1F1cE6e62Df7Eb4006867A"
+          },
+          "56": {
+            "address": "0x736eE1d7FDD19902BF1F1cE6e62Df7Eb4006867A"
+          },
+          "999": {
+            "address": "0x736eE1d7FDD19902BF1F1cE6e62Df7Eb4006867A"
+          },
+          "42161": {
+            "address": "0x736eE1d7FDD19902BF1F1cE6e62Df7Eb4006867A"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/SMSNGx.png"
     },
     {
       "chainId": 143,
@@ -82458,6 +84369,36 @@
         }
       },
       "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/SOFIx.png"
+    },
+    {
+      "chainId": 143,
+      "address": "0x147e72132ff7E60219a3bb5Fc07587CA619EBe4A",
+      "name": "Wrapped SoftBank xStock",
+      "symbol": "wSOFTBx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x147e72132ff7E60219a3bb5Fc07587CA619EBe4A"
+          },
+          "10": {
+            "address": "0x147e72132ff7E60219a3bb5Fc07587CA619EBe4A"
+          },
+          "56": {
+            "address": "0x147e72132ff7E60219a3bb5Fc07587CA619EBe4A"
+          },
+          "999": {
+            "address": "0x147e72132ff7E60219a3bb5Fc07587CA619EBe4A"
+          },
+          "42161": {
+            "address": "0x147e72132ff7E60219a3bb5Fc07587CA619EBe4A"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/SOFTBx.png"
     },
     {
       "chainId": 143,
@@ -84139,6 +86080,7 @@
         "xstocks"
       ],
       "extensions": {
+        "coinGeckoId": "wrapped-tencent-xstock",
         "crossChainAddresses": {
           "1": {
             "address": "0x41333Df9E7639188BBfca5522dC4844398Af9f9E"
@@ -84998,6 +86940,36 @@
         }
       },
       "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/TOSTx.png"
+    },
+    {
+      "chainId": 143,
+      "address": "0xb06B46FB8364c9e25c934FdC17ba596dEd3399b5",
+      "name": "Wrapped Toyota Motor xStock",
+      "symbol": "wTOYOTAx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0xb06B46FB8364c9e25c934FdC17ba596dEd3399b5"
+          },
+          "10": {
+            "address": "0xb06B46FB8364c9e25c934FdC17ba596dEd3399b5"
+          },
+          "56": {
+            "address": "0xb06B46FB8364c9e25c934FdC17ba596dEd3399b5"
+          },
+          "999": {
+            "address": "0xb06B46FB8364c9e25c934FdC17ba596dEd3399b5"
+          },
+          "42161": {
+            "address": "0xb06B46FB8364c9e25c934FdC17ba596dEd3399b5"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/TOYOTAx.png"
     },
     {
       "chainId": 143,
@@ -86855,6 +88827,9 @@
             "address": "0xbe1d3660C0b234dCa64572f806f045D5a1bEf2E5"
           },
           "56": {
+            "address": "0xbe1d3660C0b234dCa64572f806f045D5a1bEf2E5"
+          },
+          "42161": {
             "address": "0xbe1d3660C0b234dCa64572f806f045D5a1bEf2E5"
           }
         }
@@ -89161,6 +91136,36 @@
     },
     {
       "chainId": 143,
+      "address": "0xe0B07a33009B371418B023AB60011FB819Bda9F0",
+      "name": "Wrapped WuXi AppTec xStock",
+      "symbol": "wWXAPTx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0xe0B07a33009B371418B023AB60011FB819Bda9F0"
+          },
+          "10": {
+            "address": "0xe0B07a33009B371418B023AB60011FB819Bda9F0"
+          },
+          "56": {
+            "address": "0xe0B07a33009B371418B023AB60011FB819Bda9F0"
+          },
+          "999": {
+            "address": "0xe0B07a33009B371418B023AB60011FB819Bda9F0"
+          },
+          "42161": {
+            "address": "0xe0B07a33009B371418B023AB60011FB819Bda9F0"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/WXAPTx.png"
+    },
+    {
+      "chainId": 143,
       "address": "0xca50cbab3dCd9DFE63fD242212128e13BAdE5ddA",
       "name": "Wrapped WuXi XDC Cayman xStock",
       "symbol": "wWXXDCx",
@@ -89758,6 +91763,36 @@
     },
     {
       "chainId": 143,
+      "address": "0x434eD7EF18A7c7Bc084CdBE33050174E71504007",
+      "name": "Wrapped Z.AI xStock",
+      "symbol": "wZ.AIx",
+      "decimals": 18,
+      "tags": [
+        "xstocks"
+      ],
+      "extensions": {
+        "crossChainAddresses": {
+          "1": {
+            "address": "0x434eD7EF18A7c7Bc084CdBE33050174E71504007"
+          },
+          "10": {
+            "address": "0x434eD7EF18A7c7Bc084CdBE33050174E71504007"
+          },
+          "56": {
+            "address": "0x434eD7EF18A7c7Bc084CdBE33050174E71504007"
+          },
+          "999": {
+            "address": "0x434eD7EF18A7c7Bc084CdBE33050174E71504007"
+          },
+          "42161": {
+            "address": "0x434eD7EF18A7c7Bc084CdBE33050174E71504007"
+          }
+        }
+      },
+      "logoURI": "https://xstocks-metadata.backed.fi/logos/tokens/Z.AIx.png"
+    },
+    {
+      "chainId": 143,
       "address": "0xfd0A6b5Ea035e1a0C5de1C681380a14dB919383b",
       "name": "Wrapped Zalando xStock",
       "symbol": "wZAL.DEx",
@@ -90095,7 +92130,7 @@
   ],
   "version": {
     "major": 1,
-    "minor": 0,
+    "minor": 1,
     "patch": 0
   }
 }
